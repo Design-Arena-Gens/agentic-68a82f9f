@@ -1,0 +1,61 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg: 210 20% 98%;
+  --fg: 222 47% 11%;
+  --muted: 215 16% 47%;
+  --primary: 260 84% 60%;
+  --secondary: 200 98% 39%;
+  --accent: 16 100% 50%;
+}
+
+.dark {
+  --bg: 222 47% 11%;
+  --fg: 210 20% 98%;
+  --muted: 215 16% 67%;
+  --primary: 260 84% 66%;
+  --secondary: 200 98% 46%;
+  --accent: 16 100% 60%;
+}
+
+html, body, #__next {
+  height: 100%;
+}
+
+/* Utilities */
+.container-balanced {
+  @apply container max-w-6xl;
+}
+
+.btn {
+  @apply inline-flex items-center gap-2 rounded-lg px-4 py-2 text-sm font-medium shadow-soft transition-colors;
+}
+.btn-primary {
+  @apply btn bg-primary/90 text-white hover:bg-primary;
+}
+.btn-secondary {
+  @apply btn bg-secondary/90 text-white hover:bg-secondary;
+}
+.btn-ghost {
+  @apply btn bg-transparent text-fg hover:bg-fg/5 dark:hover:bg-fg/10;
+}
+
+.badge {
+  @apply inline-flex items-center rounded-full border border-fg/10 bg-fg/5 px-3 py-1 text-xs text-muted dark:border-white/10 dark:bg-white/5;
+}
+
+.card {
+  @apply rounded-2xl border border-fg/10 bg-white/60 p-6 backdrop-blur-md dark:border-white/10 dark:bg-white/5;
+}
+
+.hero-gradient {
+  background: radial-gradient(60% 60% at 50% 0%, rgba(120,119,198,.25) 0%, rgba(0,0,0,0) 100%),
+              conic-gradient(from 180deg at 50% 50%, rgba(99,102,241,.15), transparent 30%);
+}
+
+.shimmer {
+  background: linear-gradient(90deg, rgba(255,255,255,0), rgba(255,255,255,.25), rgba(255,255,255,0));
+  background-size: 200% 100%;
+}
